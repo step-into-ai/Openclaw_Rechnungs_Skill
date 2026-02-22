@@ -1,0 +1,156 @@
+@page {
+  size: A4;
+  margin: 22mm 16mm 24mm 16mm;
+}
+
+:root {
+  --ink: #0f172a;
+  --muted: #475569;
+  --line: #dbe3ef;
+  --accent: #2563eb;
+  --bg-soft: #f8fafc;
+}
+
+body {
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  color: var(--ink);
+  font-size: 11.2pt;
+}
+
+.page { padding-bottom: 34mm; }
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10mm;
+}
+
+.logo { width: 128px; }
+.head-right { text-align: right; }
+
+h1 {
+  margin: 0;
+  font-size: 34px;
+  letter-spacing: 0.2px;
+}
+
+.doc-no {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.card {
+  background: var(--bg-soft);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 8px 12px;
+  margin-bottom: 6mm;
+}
+
+.intro {
+  margin: 0 0 2px 0;
+  font-size: 11.3pt;
+  line-height: 1.3;
+}
+
+.scope {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.25;
+}
+
+.meta {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10mm;
+}
+
+.meta p { margin: 0; }
+
+.info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 4mm;
+  margin-bottom: 8mm;
+}
+
+.info-grid > div {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 8px;
+  background: #ffffff;
+}
+
+.info-grid span {
+  display: block;
+  color: var(--muted);
+  font-size: 9.8pt;
+  margin-bottom: 2px;
+}
+
+.info-grid strong { font-size: 10.8pt; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 2mm;
+}
+
+thead th {
+  text-align: left;
+  font-weight: 700;
+  color: #0b2447;
+  border-bottom: 2px solid var(--accent);
+  padding: 8px;
+}
+
+td {
+  border-bottom: 1px solid var(--line);
+  padding: 9px 8px;
+  color: var(--ink);
+  vertical-align: top;
+}
+
+.pos {
+  font-weight: 600;
+  color: #0b2447;
+}
+
+.totals {
+  margin-top: 8mm;
+  margin-left: auto;
+  width: 44%;
+  background: #fff;
+}
+
+.totals p {
+  display: flex;
+  justify-content: space-between;
+  margin: 4px 0;
+}
+
+.grand {
+  font-size: 13pt;
+  padding-top: 4px;
+  border-top: 1px solid var(--line);
+}
+
+.hint {
+  margin-top: 8mm;
+  color: var(--muted);
+  font-size: 10.5pt;
+}
+
+footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  border-top: 1px solid var(--line);
+  padding: 6mm 16mm 0 16mm;
+  font-size: 9.5pt;
+  color: #64748b;
+  background: #fff;
+}
