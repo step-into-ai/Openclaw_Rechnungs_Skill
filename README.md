@@ -70,8 +70,3 @@ Implementierbar in `scripts/db_interface.py`:
 - `get_customer(name)`
 - `get_article(query)`
 
-## Hinweise für Maintainer
-
-- Skill ist offline-first gebaut.
-- Keine produktiven Secrets ins Repo committen.
-- Für Release: keine `company.yml`, kein `onboarding.done`, keine erzeugten PDFs mit ausliefern.
